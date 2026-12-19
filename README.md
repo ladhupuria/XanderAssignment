@@ -92,3 +92,13 @@ cd MyApplication
 
 Or open the project in Android Studio and run the `app` configuration.
 
+## App Demo
+
+
+https://github.com/user-attachments/assets/814bc919-5d8b-44ec-8ca2-202a49097082
+
+
+
+
+
+
