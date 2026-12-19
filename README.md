@@ -1,9 +1,7 @@
 # Xander Bank – Retail Banking Android Assessment
 
 A simplified retail banking app built with Kotlin and Jetpack Compose. It covers the splash screen, mock login, an account summary backed by the public [JSONPlaceholder Users API](https://jsonplaceholder.typicode.com/users), bottom navigation, and unit and UI tests.
-
-> This is not a production banking app. Authentication is mocked, and no credentials are persisted.
-
+ 
 **Demo credentials:** `testuser` / `Password123`
 
 ## Features
@@ -94,12 +92,3 @@ cd MyApplication
 
 Or open the project in Android Studio and run the `app` configuration.
 
-## Known limitations
-
-- **Mock authentication.** Credentials are hard-coded in `MockAuthRepository` and checked locally. Passwords are never stored or logged, and only the username is kept in the session.
-- **Mock session persistence.** Only the username is saved, in private SharedPreferences (app backup is disabled), so reopening the app goes straight to Home until you log out. The password is never stored. A real app would store a server-issued token encrypted with the Android Keystore and expire it.
-- **Mock account data.** JSONPlaceholder has no banking data, so accounts, balances and account details come from `MockAccountRepository`. There's no transaction history.
-- **The first API user is the "logged-in" customer**, whatever username was typed.
-- **Customer cache is memory-only.** There's no offline persistence such as Room, so the first load after a cold start needs a network connection.
-- **Single Gradle module.** The layering would map directly onto `:core:domain`, `:core:data` and `:feature:*` modules if the app grew.
-- **Payments and Cards are placeholders.** R8/minification is disabled for this demo, and `material-icons-extended` increases the debug APK size.
