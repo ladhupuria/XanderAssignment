@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">Xender Bank</string>
+    <string name="app_tagline">Banking made simple</string>
+    <string name="cd_bank_logo">Xender Bank logo</string>
+
+    <!-- Login -->
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Log in to your account</string>
+    <string name="login_username">Username</string>
+    <string name="login_password">Password</string>
+    <string name="login_button">Log in</string>
+    <string name="login_show_password">Show password</string>
+    <string name="login_hide_password">Hide password</string>
+    <string name="login_error_username_required">Please enter your username</string>
+    <string name="login_error_password_required">Please enter your password</string>
+    <string name="login_error_invalid_credentials">Incorrect username or password. Please try again.</string>
+    <string name="login_demo_hint">Demo credentials: testuser / Password123</string>
+    <string name="cd_logging_in">Logging in</string>
+
+    <!-- Navigation -->
+    <string name="tab_home">Home</string>
+    <string name="tab_payments">Payments</string>
+    <string name="tab_cards">Cards</string>
+    <string name="tab_profile">Profile</string>
+    <string name="navigate_back">Navigate back</string>
+
+    <!-- Home -->
+    <string name="home_welcome">Welcome back,</string>
+    <string name="home_accounts_title">Your accounts</string>
+    <string name="home_loading">Loading your account summary</string>
+    <string name="home_refresh_failed">Couldn\'t refresh. Showing your last loaded details.</string>
+    <string name="account_available_balance">Available balance</string>
+    <string name="account_outstanding_balance">Outstanding balance</string>
+    <string name="account_type_current">Current Account</string>
+    <string name="account_type_savings">Savings Account</string>
+    <string name="account_type_credit_card">Credit Card</string>
+    <string name="cd_account_summary">%1$s, account ending %2$s, %3$s %4$s</string>
+    <string name="cd_open_account">Open account details</string>
+
+    <!-- Errors -->
+    <string name="error_title">Something went wrong</string>
+    <string name="error_no_connection">We couldn\'t connect. Check your internet connection and try again.</string>
+    <string name="error_server">Our service is temporarily unavailable. Please try again shortly.</string>
+    <string name="error_no_data">We couldn\'t find your customer details.</string>
+    <string name="error_unknown">An unexpected error occurred. Please try again.</string>
+    <string name="retry">Try again</string>
+
+    <!-- Account details -->
+    <string name="account_details_title">Account details</string>
+    <string name="account_details_number">Account number</string>
+    <string name="account_details_currency">Currency</string>
+    <string name="account_details_transactions">Recent transactions</string>
+    <string name="account_details_transactions_placeholder">Transaction history is not available in this demo.</string>
+    <string name="account_not_found">Account not found</string>
+
+    <!-- Placeholders -->
+    <string name="payments_placeholder">Send money, pay bills and manage standing orders. Coming soon.</string>
+    <string name="cards_placeholder">Freeze, unfreeze and manage your debit and credit cards. Coming soon.</string>
+
+    <!-- Profile -->
+    <string name="profile_name">Name</string>
+    <string name="profile_username">Username</string>
+    <string name="profile_email">Email</string>
+    <string name="profile_phone">Phone</string>
+    <string name="profile_website">Website</string>
+    <string name="profile_company">Company</string>
+    <string name="profile_address">Address</string>
+    <string name="profile_appearance">Appearance</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="logout">Log out</string>
+    <string name="logout_confirm_title">Log out?</string>
+    <string name="logout_confirm_message">You\'ll need to enter your username and password again to access your accounts.</string>
+    <string name="cancel">Cancel</string>
+</resources>
