@@ -1,4 +1,4 @@
-# Xender Bank – Retail Banking Android Assessment
+# Xander Bank – Retail Banking Android Assessment
 
 A simplified retail banking app built with Kotlin and Jetpack Compose. It covers the splash screen, mock login, an account summary backed by the public [JSONPlaceholder Users API](https://jsonplaceholder.typicode.com/users), bottom navigation, and unit and UI tests.
 
